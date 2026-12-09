@@ -1,20 +1,20 @@
 {
-  "name": "pystaticconfiguration",
-  "package": "PyStaticConfiguration",
-  "version": "1.0.0",
-  "title": "مكتبة pystaticconfiguration — مكتبة staticconf للغة APL للغة APL",
-  "description": "مكتبة staticconf للغة APL. كلمات عربية للغة APL تلف حزمة staticconf.",
-  "entry": "pystaticconfiguration_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "PyStaticConfiguration"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pystaticconfiguration"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pystaticconfiguration"
+ "name": "pystaticconfiguration",
+ "package": "PyStaticConfiguration",
+ "version": "1.0.0",
+ "title": "مكتبة pystaticconfiguration للغة APL",
+ "description": "مكتبة staticconf للغة APL. كلمات عربية للغة APL تلف حزمة staticconf.",
+ "entry": "pystaticconfiguration_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "PyStaticConfiguration"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pystaticconfiguration"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pystaticconfiguration"
 }
